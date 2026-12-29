@@ -1,0 +1,4 @@
+# Закрыть сайт от индексации
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow, noarchive, nosnippet"
+</IfModule>

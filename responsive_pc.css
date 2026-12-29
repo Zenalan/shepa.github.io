@@ -1,0 +1,800 @@
+/* ==========================================================================
+   PC-адаптив: 1200–1920
+   Подключать после styles.css, до responsive.css.
+   На 1920 ничего не меняется — все правила ниже срабатывают только < 1920.
+   ========================================================================== */
+
+/* ==========================================================================
+   Базовые переменные для масштабирования
+   ========================================================================== */
+
+:root {
+    --pc-scale: 1;
+}
+
+@media (max-width: 1919px) {
+    :root {
+        --pc-scale: 0.94;
+    }
+}
+
+@media (max-width: 1759px) {
+    :root {
+        --pc-scale: 0.88;
+    }
+}
+
+@media (max-width: 1599px) {
+    :root {
+        --pc-scale: 0.82;
+    }
+}
+
+@media (max-width: 1439px) {
+    :root {
+        --pc-scale: 0.76;
+    }
+}
+
+@media (max-width: 1279px) {
+    :root {
+        --pc-scale: 0.70;
+    }
+}
+
+/* ==========================================================================
+   Container / сетки
+   ========================================================================== */
+
+@media (min-width: 1400px) {
+    .container {
+        width: 83.3333%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .engineering__grid {
+        grid-template-columns: minmax(0, 650px) minmax(0, 835px);
+        gap: 32px 48px;
+        align-items: start;
+    }
+
+    .contact__grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 785px);
+        gap: 48px;
+        align-items: start;
+    }
+
+    .stages__panel {
+        grid-template-columns: minmax(0, 785px) minmax(0, 785px);
+        gap: 30px;
+        align-items: start;
+    }
+
+    .interesting__grid {
+        grid-template-columns: minmax(0, 513px) minmax(0, 1fr);
+        gap: 48px;
+        align-items: start;
+    }
+
+    .interesting__feature {
+        grid-template-columns: minmax(0, 514px) minmax(0, 1fr);
+        gap: 32px;
+        align-items: start;
+    }
+}
+
+@media (min-width: 640px) {
+    .contact__row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1199px) {
+    .services__list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+
+@media (min-width: 1400px) {
+    .site-header__inner {
+        width: 83.3333%;
+    }
+
+    .contact--email {
+        width: 242px;
+    }
+
+    .contact--phone {
+        width: 211px;
+    }
+
+    .main-nav__primary {
+        min-width: min(19.0625%, 305px);
+    }
+
+    .main-nav__rest {
+        flex-wrap: nowrap;
+        column-gap: 0.5rem;
+    }
+
+    .main-nav__list {
+        flex-wrap: nowrap;
+    }
+}
+
+@media (min-width: 1550px) {
+    .main-nav__rest {
+        column-gap: 1rem;
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+
+@media (max-width: 1919px) {
+    .site-header__top {
+        min-height: calc(86px * var(--pc-scale));
+    }
+
+    .contact {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .main-nav__list {
+        font-size: calc(20px * var(--pc-scale));
+        min-height: calc(66px * var(--pc-scale));
+    }
+
+    .main-nav__primary {
+        padding: calc(20px * var(--pc-scale)) calc(30px * var(--pc-scale));
+    }
+}
+
+@media (max-width: 1599px) {
+    .main-nav__rest {
+        column-gap: 0.75rem;
+        padding: 0 0.75rem;
+    }
+}
+
+@media (max-width: 1439px) {
+    .main-nav__rest {
+        column-gap: 0.5rem;
+        padding: 0 0.5rem;
+    }
+}
+
+@media (max-width: 1279px) {
+    .main-nav__rest {
+        column-gap: 0.35rem;
+        padding: 0 0.35rem;
+    }
+
+    .contact--email,
+    .contact--phone {
+        width: auto !important;
+    }
+
+    .contacts {
+        column-gap: 24px;
+    }
+}
+
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+
+@media (min-width: 1024px) {
+    .hero__grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 32px;
+    }
+}
+
+@media (min-width: 768px) {
+    .hero__features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1200px) {
+    .hero__features {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 24px;
+    }
+}
+
+@media (max-width: 1919px) {
+    .hero__title {
+        font-size: calc(68px * var(--pc-scale));
+    }
+
+    .hero__subtitle {
+        font-size: calc(42px * var(--pc-scale));
+    }
+
+    .hero__caption {
+        font-size: calc(24px * var(--pc-scale));
+    }
+
+    .feature__title {
+        font-size: calc(24px * var(--pc-scale));
+    }
+
+    .feature__text {
+        font-size: calc(16px * var(--pc-scale));
+    }
+
+    .hero__badge {
+        font-size: calc(16px * var(--pc-scale));
+        height: calc(39px * var(--pc-scale));
+    }
+}
+
+@media (max-width: 1599px) {
+    .hero {
+        padding-top: 48px;
+    }
+
+    .hero__grid {
+        gap: 32px;
+    }
+
+    .hero__features {
+        gap: 24px 16px;
+        margin-top: 32px;
+        padding: 24px 0 32px;
+    }
+}
+
+@media (max-width: 1439px) {
+    .hero__actions {
+        margin-top: 32px;
+    }
+
+    .btn {
+        width: calc(241px * var(--pc-scale));
+        height: calc(60px * var(--pc-scale));
+        font-size: calc(20px * var(--pc-scale));
+    }
+}
+
+/* ==========================================================================
+   Clients
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .clients__title {
+        font-size: calc(54px * var(--pc-scale));
+    }
+
+    .clients__text {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .clients__slide {
+        height: calc(76px * var(--pc-scale));
+    }
+
+    .clients__logo {
+        max-height: calc(60px * var(--pc-scale));
+    }
+}
+
+/* ==========================================================================
+   About CTA
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .about-cta__title {
+        font-size: calc(36px * var(--pc-scale));
+    }
+
+    .about-cta__subtitle {
+        font-size: calc(24px * var(--pc-scale));
+    }
+
+    .about-cta__inner {
+        min-height: calc(184px * var(--pc-scale));
+    }
+}
+
+/* ==========================================================================
+   Portfolio slider
+   ========================================================================== */
+
+@media (min-width: 1400px) {
+    .slider {
+        width: 83.3333%;
+    }
+}
+
+@media (max-width: 1919px) {
+    .slider {
+        margin-top: calc(85px * var(--pc-scale));
+    }
+
+    .slider__title {
+        font-size: clamp(2rem, 3.6vw, 54px);
+    }
+
+    .slider__intro {
+        font-size: clamp(1rem, 1.25vw, 20px);
+    }
+
+    .slider__caption {
+        font-size: clamp(1rem, 1.45vw, 24px);
+    }
+
+    .slider .slider__all {
+        min-height: calc(60px * var(--pc-scale));
+        font-size: calc(20px * var(--pc-scale));
+    }
+}
+
+@media (max-width: 1439px) {
+    .slider__header {
+        margin-block-end: 2.5rem;
+    }
+
+    .slider .slider__all {
+        margin-block-start: 3rem;
+    }
+}
+
+/* ==========================================================================
+   Engineering
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .engineering {
+        padding: calc(100px * var(--pc-scale)) 0;
+    }
+
+    .engineering__title {
+        font-size: clamp(30px, 3.1vw, 54px);
+    }
+
+    .engineering__intro {
+        font-size: clamp(16px, 1.25vw, 20px);
+    }
+
+    .engineering__group-title {
+        font-size: clamp(18px, 1.45vw, 24px);
+    }
+
+    .chip {
+        font-size: calc(16px * var(--pc-scale));
+        min-height: calc(39px * var(--pc-scale));
+        padding: 0 calc(16px * var(--pc-scale));
+    }
+
+    .engineering__architects {
+        padding: calc(30px * var(--pc-scale));
+    }
+
+    .engineering__architects-title {
+        font-size: clamp(18px, 1.45vw, 24px);
+    }
+
+    .person__avatar {
+        width: calc(64px * var(--pc-scale));
+        height: calc(64px * var(--pc-scale));
+        font-size: calc(24px * var(--pc-scale));
+    }
+
+    .person__name {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .person__bio {
+        font-size: calc(16px * var(--pc-scale));
+    }
+}
+
+@media (max-width: 1439px) {
+    .engineering__grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 32px;
+    }
+}
+
+/* ==========================================================================
+   Team (Swiper)
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .team-header h2 {
+        font-size: clamp(30px, 3.1vw, 54px);
+    }
+
+    .team-header p {
+        font-size: clamp(14px, 1.15vw, 20px);
+    }
+
+    .team-slide {
+        width: clamp(220px, 18.5vw, 320px);
+        min-height: clamp(278px, 20vw, 417px);
+        max-height: clamp(278px, 20vw, 417px);
+    }
+
+    .team-slide__name {
+        font-size: clamp(15px, 1.15vw, 24px);
+    }
+
+    .team-slide__role {
+        font-size: clamp(14px, 0.95vw, 20px);
+    }
+
+    .team-swiper {
+        margin-top: clamp(64px, 7vw, 146px);
+    }
+}
+
+@media (max-width: 1439px) {
+    .team-slide {
+        width: clamp(200px, 20vw, 280px);
+        min-height: clamp(260px, 21vw, 380px);
+        max-height: clamp(260px, 21vw, 380px);
+    }
+}
+
+/* ==========================================================================
+   Services
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .services {
+        padding: 40px 0 50px;
+        margin-top: calc(100px * var(--pc-scale));
+    }
+
+    .services__header {
+        margin-bottom: calc(120px * var(--pc-scale));
+    }
+
+    .services__title {
+        font-size: clamp(30px, 3.1vw, 54px);
+    }
+
+    .services__all {
+        min-width: calc(241px * var(--pc-scale));
+        min-height: calc(60px * var(--pc-scale));
+        padding: 0 calc(50px * var(--pc-scale));
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .services__list {
+        gap: calc(24px * var(--pc-scale));
+    }
+
+    .service-card {
+        min-height: calc(266px * var(--pc-scale));
+        padding: calc(24px * var(--pc-scale)) calc(20px * var(--pc-scale)) calc(40px * var(--pc-scale));
+    }
+
+    .service-card__category,
+    .service-card__name {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .service-card__icon {
+        width: calc(130px * var(--pc-scale));
+    }
+}
+
+@media (max-width: 1599px) {
+    .services__header {
+        margin-bottom: 80px;
+    }
+}
+
+@media (max-width: 1439px) {
+    .services__list {
+        gap: 16px;
+    }
+
+    .service-card {
+        min-height: 230px;
+        padding: 20px 16px 32px;
+    }
+}
+
+/* ==========================================================================
+   Audit CTA
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .audit__inner {
+        min-height: calc(277px * var(--pc-scale));
+        padding: calc(50px * var(--pc-scale)) 0;
+    }
+
+    .audit__title {
+        font-size: clamp(24px, 2.1vw, 36px);
+    }
+
+    .audit__subtitle {
+        font-size: clamp(20px, 1.7vw, 30px);
+    }
+
+    .audit__text {
+        font-size: clamp(16px, 1.25vw, 20px);
+    }
+
+    .audit__decor {
+        width: min(373px, 24vw);
+    }
+}
+
+/* ==========================================================================
+   Contact
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .contact_section {
+        padding: calc(150px * var(--pc-scale)) 0 calc(100px * var(--pc-scale));
+    }
+
+    .contact__title {
+        font-size: clamp(30px, 3.1vw, 52px);
+    }
+
+    .contact__intro {
+        font-size: clamp(16px, 1.25vw, 20px);
+    }
+
+    .contact__benefit {
+        font-size: clamp(16px, 1.25vw, 20px);
+    }
+
+    .contact__contacts-title {
+        font-size: clamp(18px, 1.35vw, 24px);
+    }
+
+    .contact__contact {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .contact__form {
+        padding: calc(40px * var(--pc-scale));
+    }
+
+    .contact__label {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .contact__input,
+    .contact__textarea {
+        font-size: calc(18px * var(--pc-scale));
+    }
+
+    .contact__input {
+        height: calc(60px * var(--pc-scale));
+    }
+
+    .contact__textarea {
+        min-height: calc(120px * var(--pc-scale));
+    }
+
+    .contact__submit {
+        min-width: calc(337px * var(--pc-scale));
+        height: calc(60px * var(--pc-scale));
+    }
+
+    .contact__file {
+        min-height: calc(60px * var(--pc-scale));
+        font-size: calc(18px * var(--pc-scale));
+    }
+}
+
+@media (max-width: 1439px) {
+    .contact__grid {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 620px);
+        gap: 32px;
+    }
+}
+
+/* ==========================================================================
+   Stages
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .stages {
+        padding: calc(100px * var(--pc-scale)) 0;
+    }
+
+    .stages__title {
+        font-size: clamp(30px, 3.1vw, 54px);
+    }
+
+    .stages__intro {
+        font-size: clamp(16px, 1.25vw, 20px);
+    }
+
+    .stages__tab {
+        font-size: clamp(32px, 3.1vw, 54px);
+    }
+
+    .stages__number {
+        font-size: clamp(64px, 6vw, 110px);
+    }
+
+    .stages__name {
+        font-size: clamp(24px, 2.2vw, 36px);
+    }
+
+    .stages__text {
+        font-size: clamp(16px, 1.25vw, 20px);
+    }
+}
+
+@media (max-width: 1439px) {
+    .stages__tabs {
+        gap: 12px 40px;
+    }
+
+    .stages__panel {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 24px;
+    }
+}
+
+/* ==========================================================================
+   FAQ
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .faq {
+        padding: calc(100px * var(--pc-scale)) 0;
+    }
+
+    .faq__title {
+        font-size: clamp(30px, 3.1vw, 54px);
+    }
+
+    .faq__summary {
+        min-height: calc(80px * var(--pc-scale));
+        padding:
+            calc(16px * var(--pc-scale)) calc(24px * var(--pc-scale)) calc(16px * var(--pc-scale)) calc(40px * var(--pc-scale));
+    }
+
+    .faq__question {
+        font-size: clamp(16px, 1.45vw, 24px);
+    }
+
+    .faq__answer {
+        padding: 0 calc(40px * var(--pc-scale)) calc(24px * var(--pc-scale));
+        font-size: clamp(14px, 1.25vw, 20px);
+    }
+
+    .faq__arrow {
+        width: calc(44px * var(--pc-scale));
+        height: calc(44px * var(--pc-scale));
+    }
+}
+
+/* ==========================================================================
+   Interesting
+   ========================================================================== */
+
+@media (max-width: 1919px) {
+    .interesting {
+        padding: calc(50px * var(--pc-scale)) 0 calc(60px * var(--pc-scale));
+    }
+
+    .interesting__title {
+        font-size: clamp(30px, 3.1vw, 54px);
+    }
+
+    .interesting__tab {
+        min-width: calc(190px * var(--pc-scale));
+        height: calc(60px * var(--pc-scale));
+        font-size: calc(24px * var(--pc-scale));
+    }
+
+    .interesting__item {
+        min-height: calc(116px * var(--pc-scale));
+        padding: calc(16px * var(--pc-scale));
+    }
+
+    .interesting__item-date,
+    .interesting__item-title {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .interesting__date,
+    .interesting__name {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .interesting__link,
+    .interesting__all {
+        height: calc(56px * var(--pc-scale));
+        font-size: calc(20px * var(--pc-scale));
+    }
+}
+
+@media (max-width: 1439px) {
+    .interesting__grid {
+        grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .interesting__feature {
+        grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+        gap: 24px;
+    }
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+@media (min-width: 1200px) {
+    .footer__main {
+        grid-template-columns: 300px minmax(0, 1fr);
+        gap: 0 80px;
+        align-items: start;
+    }
+}
+
+@media (max-width: 1199px) {
+    .fmt {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1919px) {
+    .footer__subscribe-title {
+        font-size: calc(24px * var(--pc-scale));
+    }
+
+    .footer__subscribe {
+        width: calc(514px * var(--pc-scale));
+        height: calc(60px * var(--pc-scale));
+    }
+
+    .footer__input {
+        font-size: calc(18px * var(--pc-scale));
+    }
+
+    .footer__heading {
+        font-size: calc(24px * var(--pc-scale));
+    }
+
+    .footer__links a {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .footer__links--big a {
+        font-size: calc(24px * var(--pc-scale));
+    }
+
+    .footer__contact {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .footer__legal {
+        font-size: calc(20px * var(--pc-scale));
+    }
+
+    .footer__tagline {
+        font-size: calc(18px * var(--pc-scale));
+    }
+}
+
+@media (max-width: 1439px) {
+    .footer__main {
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 0 48px;
+    }
+
+    .fmt {
+        gap: 24px;
+    }
+}

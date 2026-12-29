@@ -1,176 +1,1153 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ru">
+
 <head>
-  <meta charset="utf-8">
-  <title>VimeoPRO - Главная</title>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <meta content="" name="keywords">
-  <meta content="" name="description">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Megaorion — Разработка сайтов</title>
 
-  <!-- Favicons -->
-  <link href="img/favicon.png" rel="icon">
-  <link href="img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Raleway:400,700,900|Lato:400,900" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+    <!-- CSS Swiper -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 
-  <!-- Bootstrap CSS File -->
-  <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Libraries CSS Files -->
-  <link href="lib/font-awesome/css/font-awesome.min.css" rel="stylesheet">
-  <link href="lib/prettyphoto/css/prettyphoto.css" rel="stylesheet">
-  <link href="lib/hover/hoverex-all.css" rel="stylesheet">
-
-  <!-- Main Stylesheet File -->
-  <link href="css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-    Template Name: Solid
-    Template URL: https://templatemag.com/solid-bootstrap-business-template/
-    Author: TemplateMag.com
-    License: https://templatemag.com/license/
-  ====================================================== -->
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="responsive_pc.css" />
+    <link rel="stylesheet" href="responsive_tablet.css" />
+    <link rel="stylesheet" href="responsive_mobile.css" />
 </head>
 
 <body>
+    <header class="site-header">
+        <div class="site-header__inner">
+            <div class="site-header__top">
+                <div class="site-header__brand-social">
+                    <a class="brand" href="/" aria-label="Megaorion">
+                        <img class="brand__mark" src="assets/icons/logo-mark.svg" alt="" />
+                        <img class="brand__wordmark" src="assets/icons/logo-wordmark.svg" alt="megaorion" />
+                    </a>
 
-	<!-- Fixed navbar -->
-	<div class="navbar navbar-default navbar-fixed-top" role="navigation">
-		<div class="container">
-			<div class="navbar-header">
-				<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-					<span class="sr-only">Toggle navigation</span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-				</button>
-				<a class="navbar-brand" href="index.html"><img src="img/logo.png" width="120" height="51" class="img-responsive"></a>
-			</div>
-			<div class="navbar-collapse collapse navbar-right">
-				<ul class="nav navbar-nav">
-					<li class="active"><a href="index.html">ДОМОЙ</a></li>
-					<li><a href="about.html">ИНФОРМАЦИЯ</a></li>
-					<li><a href="portfolio.html">НАШЕ ПОРТФОЛИО</a></li>
-					<li><a href="price.html">ЦЕНЫ</a></li>
-				</ul>
-			</div>
-			<!--/.nav-collapse -->
-		</div>
-	</div>
+                    <div class="socials" aria-label="Социальные сети">
+                        <a class="social social--vk" href="#" aria-label="ВКонтакте">
+                            <img src="assets/icons/vk-circle.svg" alt="" />
+                            <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                        </a>
+                        <a class="social" href="#" aria-label="Telegram">
+                            <img src="assets/icons/telegram.svg" alt="" />
+                        </a>
+                        <a class="social" href="#" aria-label="Социальная сеть">
+                            <img src="assets/icons/third-circle.svg" alt="" />
+                            <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                        </a>
+                    </div>
+                </div>
 
-	<!-- *****************************************************************************************************************
-	   HEADERWRAP
-	   ***************************************************************************************************************** -->
-	<div id="headerwrap">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-8 col-lg-offset-2">
-					<h3>Создайте уникальный браузер для своего ребенка</h3>
-					<h1>VimeoPRO - компания по созданию уникального внешнего вида <br> вашего браузера</h1>
-					<h5>Это лабораторная работа Щепелева Артемия</h5>
-					<h5>Группа 16-ПРИ, это не коммерческий сайт</h5>
-				</div>
-				<div class="col-lg-8 col-lg-offset-2 himg">
-					<img src="img/browser.png" class="img-responsive">
-				</div>
-			</div>
-			<!-- /row -->
-		</div>
-		<!-- /container -->
-	</div>
-	<!-- /headerwrap -->
-	<!-- *****************************************************************************************************************
-	   SERVICE LOGOS
-	   ***************************************************************************************************************** -->
-	<div id="service">
-		<div class="container">
-			<div class="row centered">
-				<div class="col-md-4">
-					<i class="fa fa-heart-o"></i>
-					<h4>Сделано с душой</h4>
-					<p>Наши дизайнеры всегда имеют вдохновения и идеи для каждого, а так же непрочь придумать что-то необычное</p>
-					<p><br /><a href="#" class="btn btn-theme">Узнать больше</a></p>
-				</div>
-				<div class="col-md-4">
-					<i class="fa fa-flask"></i>
-					<h4>Учитываем все ваши пожелания</h4>
-					<p>Любой каприз за ваши деньги! Если вы желаете сделать тему браузера по непопулярному аниме/манге или вовсе фанфику, мы способны придумать ее для вас и даже сделать авторские рисунки для фона!</p>
-					<p><br /><a href="#" class="btn btn-theme">Узнать больше</a></p>
-				</div>
-				<div class="col-md-4">
-					<i class="fa fa-trophy"></i>
-					<h4>Высшее качество</h4>
-					<p>Мы имеем десятилетний опыт в создании GUI для браузера, уж мы то точно сможем реализовать те самые "линии"</p>
-					<p><br /><a href="#" class="btn btn-theme">Узнать больше</a></p>
-				</div>
-			</div>
-		</div>
-	</div>
+                <address class="contacts">
+                    <a class="contact contact--email" href="mailto:info@megaorion.ru">
+                        <img src="assets/icons/email.svg" alt="" />
+                        <span>info@megaorion.ru</span>
+                    </a>
+                    <a class="contact contact--phone" href="tel:+74832329545">
+                        <img src="assets/icons/phone.svg" alt="" />
+                        <span>8 (4832) 32-95-45</span>
+                    </a>
+                </address>
+            </div>
 
-	
-	<!-- *****************************************************************************************************************
-		  FOOTER
-		  ***************************************************************************************************************** -->
-	<div id="footerwrap">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-4">
-					<h4>О нас</h4>
-					<div class="hline-w"></div>
-					<p>VimeoPRO - мы занимаемся разработкой тем для браузеров самой разной сложности. Кастомные темы для каждого!</p>
-				</div>
-				<div class="col-lg-4">
-					<h4>Мы в соцсетях</h4>
-					<div class="hline-w"></div>
-					<p>
-						<a href="#"><i class="fa fa-dribbble"></i></a>
-						<a href="#"><i class="fa fa-facebook"></i></a>
-						<a href="#"><i class="fa fa-twitter"></i></a>
-						<a href="#"><i class="fa fa-instagram"></i></a>
-						<a href="#"><i class="fa fa-tumblr"></i></a>
-					</p>
-				</div>
-				<div class="col-lg-4">
-					<h4>Наш адрес</h4>
-					<div class="hline-w"></div>
-					<p>
-						бул. 50-летия Октября<br /> Брянская область, Брянск,<br /> Российская федерация<br />
-					</p>
-				</div>
+            <nav class="main-nav" aria-label="Основное меню">
+                <div class="rule rule--top" aria-hidden="true">
+                    <img src="assets/icons/rule.svg" alt="" />
+                </div>
 
-			</div>
-		</div>
-	</div>
+                <ul class="main-nav__list">
+                    <li class="main-nav__item main-nav__item--has-dropdown">
+                        <span class="main-nav__primary" tabindex="0"> Разработка сайтов </span>
 
-	<div id="copyrights">
-		<div class="container">
-			<p>
-				&copy; Copyrights <strong>Solid</strong>. All Rights Reserved
-			</p>
-			<div class="credits">
-				<!--
-				  You are NOT allowed to delete the credit link to TemplateMag with free version.
-				  You can delete the credit link only if you bought the pro version.
-				  Buy the pro version with working PHP/AJAX contact form: https://templatemag.com/solid-bootstrap-business-template/
-				  Licensing information: https://templatemag.com/license/
-				-->
-				Created with Solid template by <a href="https://templatemag.com/">TemplateMag</a>
-			</div>
-		</div>
-	</div>
-	<!-- / copyrights -->
-	<!-- JavaScript Libraries -->
-	<script src="lib/jquery/jquery.min.js"></script>
-	<script src="lib/bootstrap/js/bootstrap.min.js"></script>
-	<script src="lib/php-mail-form/validate.js"></script>
-	<script src="lib/prettyphoto/js/prettyphoto.js"></script>
-	<script src="lib/isotope/isotope.min.js"></script>
-	<script src="lib/hover/hoverdir.js"></script>
-	<script src="lib/hover/hoverex.min.js"></script>
+                        <div class="dropdown" role="menu" aria-label="Разработка сайтов">
+                            <ul class="dropdown__list">
+                                <li><a class="dropdown__link" href="#" role="menuitem">Корпоративный</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Сайт-визитка</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Лендинг</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Премиум</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Интернет-магазин</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Строительные сайты</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Юридические сайты</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Туристические сайты</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Сайты на Tilda</a></li>
+                                <li><a class="dropdown__link" href="#" role="menuitem">Сайты на 1C-Битрикс</a></li>
+                            </ul>
+                        </div>
+                    </li>
 
-	<!-- Template Main Javascript File -->
-	<script src="js/main.js"></script>
+                    <li class="main-nav__rest">продвижение</li>
+                    <li class="main-nav__rest">Цены</li>
+                    <li class="main-nav__rest">Другие услуги</li>
+                    <li class="main-nav__rest">Кейсы</li>
+                    <li class="main-nav__rest">Интересное</li>
+                    <li class="main-nav__rest">О нас</li>
+                    <li class="main-nav__rest">Контакты</li>
+                </ul>
 
+                <div class="rule rule--bottom" aria-hidden="true">
+                    <img src="assets/icons/rule.svg" alt="" />
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero-shell">
+            <div class="container">
+                <div class="hero__grid">
+                    <div class="hero__content">
+                        <span class="hero__badge">
+                            <span class="hero__badge-dot" aria-hidden="true"></span>
+                            Аккредитованная IT-компания
+                        </span>
+
+                        <h1 class="hero__title">IT-решения<br />любой сложности</h1>
+                        <p class="hero__subtitle">для вашего бизнеса</p>
+
+                        <div class="hero__actions">
+                            <a class="btn btn--primary" href="#">Оставить заявку</a>
+                            <a class="btn btn--accent" href="#">Услуги и цены</a>
+                        </div>
+                    </div>
+
+                    <div class="hero__visual">
+                        <div class="hero__glow" aria-hidden="true"></div>
+
+                        <!-- Swiper -->
+                        <div class="swiper hero__slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img class="hero__image" src="assets/images/slide_hero_1.png"
+                                        alt="Разработка сайтов на 1С Битрикс" />
+                                    <p class="hero__caption">Разработка сайтов на 1С Битрикс</p>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img class="hero__image" src="assets/images/slide_hero_1.png"
+                                        alt="Внедрение CRM-систем" />
+                                    <p class="hero__caption">Внедрение CRM-систем</p>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img class="hero__image" src="assets/images/slide_hero_1.png"
+                                        alt="Поддержка и развитие проектов" />
+                                    <p class="hero__caption">Поддержка и развитие проектов</p>
+                                </div>
+                                <div class="swiper-slide">
+                                    <img class="hero__image" src="assets/images/slide_hero_1.png"
+                                        alt="Интеграция с 1С" />
+                                    <p class="hero__caption">Интеграция с 1С</p>
+                                </div>
+                            </div>
+
+                            <!-- Точки-пагинация -->
+                            <div class="swiper-pagination hero__dots"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <ul class="hero__features">
+                    <li class="feature">
+                        <span class="feature__mark" aria-hidden="true">
+                            <img src="assets/icons/mark.svg" alt="" />
+                        </span>
+                        <div>
+                            <p class="feature__title">Минцифры РФ</p>
+                            <p class="feature__text">Официально аккредитованная IT-компания</p>
+                        </div>
+                    </li>
+                    <li class="feature">
+                        <span class="feature__mark" aria-hidden="true">
+                            <img src="assets/icons/mark.svg" alt="" />
+                        </span>
+                        <div>
+                            <p class="feature__title">1C-Битрикс</p>
+                            <p class="feature__text">Сертифицированный партнёр с подтверждёнными компетенциями</p>
+                        </div>
+                    </li>
+                    <li class="feature">
+                        <span class="feature__mark" aria-hidden="true">
+                            <img src="assets/icons/mark.svg" alt="" />
+                        </span>
+                        <div>
+                            <p class="feature__title">Свой штат инженеров</p>
+                            <p class="feature__text">Собственная команда сертифицированных разработчиков</p>
+                        </div>
+                    </li>
+                    <li class="feature">
+                        <span class="feature__mark" aria-hidden="true">
+                            <img src="assets/icons/mark.svg" alt="" />
+                        </span>
+                        <div>
+                            <p class="feature__title">152-ФЗ и NDA</p>
+                            <p class="feature__text">Строгая защита данных и коммерческой тайны</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="clients">
+            <div class="container">
+                <div class="clients__head">
+                    <h2 class="clients__title">Компании, которые нам доверяют</h2>
+                    <p class="clients__text">
+                        Опытные специалисты, фиксированная стоимость и индивидуальный подход к каждому проекту — это
+                        «Мегаорион».
+                    </p>
+                </div>
+
+                <div class="swiper clients__slider">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/hansa.png" alt="Логотип клиента 1" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/akarius.png" alt="Логотип клиента 2" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/angfa.png" alt="Логотип клиента 3" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/plitburg.png" alt="Логотип клиента 4" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/hansa.png" alt="Логотип клиента 5" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/akarius.png" alt="Логотип клиента 6" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/angfa.png" alt="Логотип клиента 7" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/plitburg.png" alt="Логотип клиента 8" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-cta">
+            <div class="container">
+                <div class="about-cta__inner">
+                    <img src="assets/images/logo_colored.svg" alt="" />
+
+                    <div class="about-cta__content">
+                        <h2 class="about-cta__title">Мегаорион — невозможное? Решаем. Сложное? Берём.</h2>
+                        <p class="about-cta__subtitle">Разработка, на которую можно положиться.</p>
+                    </div>
+
+                    <a class="btn btn--primary about-cta__btn" href="#"> О компании </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="slider" aria-labelledby="portfolio-title">
+            <div class="slider__header">
+                <h2 id="portfolio-title" class="slider__title">Результат<br />нашей работы</h2>
+                <p class="slider__intro">
+                    Реализованные проекты — показатель нашего опыта и профессионализма. В нашем портфолио делимся
+                    опытом разработки сайтов, рассказываем о процессе реализации и результатах.
+                </p>
+                <button class="slider__all" type="button" aria-expanded="false" aria-controls="portfolio-projects">
+                    Смотреть все
+                </button>
+            </div>
+
+            <div class="slider__carousel" role="group" aria-roledescription="карусель" aria-label="Проекты">
+                <div class="slider__track" id="portfolio-projects" role="group" aria-label="Слайды проектов">
+                    <figure class="slider__slide slider__slide--far-left" aria-hidden="true">
+                        <div class="slider__media">
+                            <a href="#" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/images/portfolio/businessfox.png" alt="Скриншот сайта проекта 1"
+                                    draggable="false" />
+                            </a>
+                        </div>
+                        <figcaption>Как мы превратили «старый сайт» в цифровой шедевр на 1С-Битрикс</figcaption>
+                    </figure>
+
+                    <figure class="slider__slide slider__slide--left" aria-hidden="true">
+                        <div class="slider__media">
+                            <a href="#" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/images/portfolio/emgroup.png" alt="Скриншот сайта проекта 2"
+                                    draggable="false" />
+                            </a>
+                        </div>
+                        <figcaption>Как мы превратили «старый сайт» в цифровой шедевр на 1С-Битрикс</figcaption>
+                    </figure>
+
+                    <figure class="slider__slide slider__slide--active">
+                        <div class="slider__media">
+                            <a href="#" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/images/portfolio/epicname.png"
+                                    alt="Дизайн сайта Epic Name на нескольких устройствах" draggable="false" />
+                            </a>
+                        </div>
+                        <figcaption>Как мы превратили «старый сайт» в цифровой шедевр на 1С-Битрикс</figcaption>
+                    </figure>
+
+                    <figure class="slider__slide slider__slide--right" aria-hidden="true">
+                        <div class="slider__media">
+                            <a href="#" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/images/portfolio/movireg.png" alt="Скриншот сайта проекта 4"
+                                    draggable="false" />
+                            </a>
+                        </div>
+                        <figcaption>Как мы превратили «старый сайт» в цифровой шедевр на 1С-Битрикс</figcaption>
+                    </figure>
+
+                    <figure class="slider__slide slider__slide--far-right" aria-hidden="true">
+                        <div class="slider__media">
+                            <a href="#" target="_blank" rel="noopener noreferrer">
+                                <img src="assets/images/portfolio/somesite.png" alt="Скриншот сайта проекта 5"
+                                    draggable="false" />
+                            </a>
+                        </div>
+                        <figcaption>Как мы превратили «старый сайт» в цифровой шедевр на 1С-Битрикс</figcaption>
+                    </figure>
+                </div>
+
+                <p class="slider__caption" aria-hidden="true">
+                    Как мы превратили «старый сайт» в цифровой шедевр на 1С-Битрикс
+                </p>
+
+                <div class="slider__controls" role="group" aria-label="Управление слайдами">
+                    <button class="slider__arrow slider__arrow--prev" type="button" aria-label="Предыдущий слайд"
+                        aria-controls="portfolio-projects"></button>
+                    <div class="slider__dots" role="group" aria-label="Выбор слайда">
+                        <button class="slider__dot" type="button" aria-label="Слайд 1 из 5"
+                            aria-controls="portfolio-projects"></button>
+                        <button class="slider__dot" type="button" aria-label="Слайд 2 из 5"
+                            aria-controls="portfolio-projects"></button>
+                        <button class="slider__dot" type="button" aria-label="Слайд 3 из 5"
+                            aria-controls="portfolio-projects" aria-current="true"></button>
+                        <button class="slider__dot" type="button" aria-label="Слайд 4 из 5"
+                            aria-controls="portfolio-projects"></button>
+                        <button class="slider__dot" type="button" aria-label="Слайд 5 из 5"
+                            aria-controls="portfolio-projects"></button>
+                    </div>
+                    <button class="slider__arrow slider__arrow--next" type="button" aria-label="Следующий слайд"
+                        aria-controls="portfolio-projects"></button>
+                </div>
+
+                <p class="slider__sr-only" role="status" aria-atomic="true"></p>
+            </div>
+        </section>
+
+        <section class="services" aria-labelledby="services-title">
+            <div class="container">
+
+                <header class="services__header">
+                    <h2 id="services-title" class="services__title">Наши услуги</h2>
+                    <a class="services__all" href="#">Все услуги</a>
+                </header>
+
+                <ul class="services__list">
+
+                    <li class="service-card">
+                        <img class="service-card__icon" src="assets/images/icon_services_1.png" alt=""
+                            aria-hidden="true" />
+
+                        <span class="service-card__folder" aria-hidden="true"></span>
+
+                        <span class="service-card__category">Услуги 1-С Битрикс</span>
+                        <h3 class="service-card__name">Разработка лендингов на <br>1-С Битрикс
+                            <a href="#" aria-label="Подробнее: Техническая поддержка B2B-портала">
+                                <img src="assets/icons/arrow_glass.svg" alt="">
+                            </a>
+                        </h3>
+                        <a class="service-card__link" href="#"
+                            aria-label="Подробнее: Разработка лендингов на 1-С Битрикс"></a>
+                    </li>
+
+                    <li class="service-card">
+                        <img class="service-card__icon" src="assets/images/team/employee-1.png" alt=""
+                            aria-hidden="true" />
+
+                        <span class="service-card__folder" aria-hidden="true"></span>
+
+                        <span class="service-card__category">Услуги 1-С Битрикс</span>
+                        <h3 class="service-card__name">Разработка интернет-магазина на 1С-Битрикс
+                            <a href="#" aria-label="Подробнее: Техническая поддержка B2B-портала">
+                                <img src="assets/icons/arrow_glass.svg" alt="">
+                            </a>
+                        </h3>
+                        <a class="service-card__link" href="#"
+                            aria-label="Подробнее: Разработка интернет-магазина на 1С-Битрикс"></a>
+                    </li>
+
+                    <li class="service-card">
+                        <img class="service-card__icon" src="assets/images/team/employee-2.png" alt=""
+                            aria-hidden="true" />
+
+                        <span class="service-card__folder" aria-hidden="true"></span>
+
+                        <span class="service-card__category">Услуги B2B</span>
+                        <h3 class="service-card__name">Техническая поддержка B2B-портала
+                            <a href="#" aria-label="Подробнее: Техническая поддержка B2B-портала">
+                                <img src="assets/icons/arrow_glass.svg" alt="">
+                            </a>
+                        </h3>
+                        <a class="service-card__link" href="#"
+                            aria-label="Подробнее: Техническая поддержка B2B-портала"></a>
+                    </li>
+
+                    <li class="service-card">
+                        <img class="service-card__icon" src="assets/images/team/employee-3.png" alt=""
+                            aria-hidden="true" />
+
+                        <span class="service-card__folder" aria-hidden="true"></span>
+
+                        <span class="service-card__category">Услуги 1-С Битрикс</span>
+                        <h3 class="service-card__name">Разработка B2B-порталов на 1С-Битрикс
+                            <a href="#" aria-label="Подробнее: Техническая поддержка B2B-портала">
+                                <img src="assets/icons/arrow_glass.svg" alt="">
+                            </a>
+                        </h3>
+                        <a class="service-card__link" href="#"
+                            aria-label="Подробнее: Разработка лендингов на 1-С Битрикс"></a>
+                    </li>
+
+
+
+                </ul>
+
+            </div>
+        </section>
+
+        <section class="stages" aria-labelledby="stages-title">
+            <div class="container">
+
+                <h2 id="stages-title" class="stages__title">Этапы работы</h2>
+                <p class="stages__intro">
+                    Опытные специалисты, фиксированная стоимость и индивидуальный подход к каждому
+                    проекту — это «Мегаорион».
+                </p>
+
+                <div class="stages__nav">
+                    <div class="stages__tabs" role="tablist" aria-label="Этапы работы">
+                        <button class="stages__tab is-active" type="button" role="tab" aria-selected="true"
+                            data-stage="0">01</button>
+                        <button class="stages__tab" type="button" role="tab" aria-selected="false"
+                            data-stage="1">02</button>
+                        <button class="stages__tab" type="button" role="tab" aria-selected="false"
+                            data-stage="2">03</button>
+                        <button class="stages__tab" type="button" role="tab" aria-selected="false"
+                            data-stage="3">04</button>
+                        <button class="stages__tab" type="button" role="tab" aria-selected="false"
+                            data-stage="4">05</button>
+                    </div>
+
+                    <div class="stages__arrows">
+                        <button class="stages__arrow stages__arrow--prev" type="button" aria-label="Предыдущий этап">
+                            <img src="assets/icons/arrow_steps.svg" alt="">
+                        </button>
+                        <button class="stages__arrow stages__arrow--next" type="button" aria-label="Следующий этап">
+                            <img src="assets/icons/arrow_steps.svg" alt=""></button>
+                    </div>
+                </div>
+
+                <div class="stages__panel" role="tabpanel">
+                    <div class="stages__content">
+                        <p class="stages__number"></p>
+                        <h3 class="stages__name"></h3>
+                        <!-- <hr class="stages__divider" /> -->
+                        <p class="stages__text"></p>
+                    </div>
+
+                    <div class="stages__media">
+                        <img class="stages__image" src="" alt="" />
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="audit" aria-labelledby="audit-title">
+            <div class="container">
+
+                <div class="audit__inner">
+
+                    <div class="audit__content">
+                        <h2 id="audit-title" class="audit__title">
+                            Не готовы сразу заказывать разработку?
+                        </h2>
+                        <p class="audit__subtitle">
+                            Начните с экспресс-аудита
+                        </p>
+                        <p class="audit__text">
+                            Наш технический директор изучит ваш текущий сайт на 1C-Битрикс,
+                            архитектуру ПО или черновик ТЗ и подготовит документ с точками роста,
+                            оценкой рисков и вилкой бюджета.
+                        </p>
+                    </div>
+
+
+
+                    <img class="audit__decor" src="assets/images/audit_image.png" alt="" aria-hidden="true" />
+
+                    <a class="btn btn--accent audit__btn" href="#">
+                        Обсудить аудит
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="engineering" aria-labelledby="engineering-title">
+            <div class="container">
+
+                <h2 id="engineering-title" class="engineering__title">
+                    Инженерная культура и современный стек
+                </h2>
+                <p class="engineering__intro">
+                    Не используем «костыли» и редкие технологии, для которых потом невозможно найти
+                    разработчиков. В команде работают только штатные специалисты уровня Middle+ и Senior.
+                </p>
+
+                <div class="engineering__grid">
+
+                    <aside class="engineering__architects" aria-label="Архитекторы проекта">
+                        <p class="engineering__architects-title">
+                            За ваш проект отвечают архитекторы с опытом от 10 лет
+                        </p>
+
+                        <ul class="engineering__people">
+                            <li class="person">
+                                <span class="person__avatar" aria-hidden="true">АС</span>
+                                <div class="person__info">
+                                    <p class="person__name">Алексей Смирнов — CTO / Технический директор</p>
+                                    <p class="person__bio">
+                                        14 лет в Enterprise-разработке. Проектировал высоконагруженные билдинги и
+                                        ERP-системы.
+                                    </p>
+                                </div>
+                            </li>
+
+                            <li class="person">
+                                <span class="person__avatar" aria-hidden="true">АС</span>
+                                <div class="person__info">
+                                    <p class="person__name">Алексей Смирнов — CTO / Технический директор</p>
+                                    <p class="person__bio">
+                                        14 лет в Enterprise-разработке. Проектировал высоконагруженные билдинги и
+                                        ERP-системы.
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </aside>
+
+
+                    <div class="engineering__main">
+                        <div class="engineering__groups">
+
+                            <div class="engineering__group">
+                                <h3 class="engineering__group-title">
+                                    Ядро экспертизы №1 • B2B порталы и e-commerce
+                                </h3>
+                                <ul class="engineering__chips engineering__chips--accent">
+                                    <li class="chip">1С-Битрикс (Бизнес / Энтерпрайз)</li>
+                                    <li class="chip">PHP 8.x</li>
+                                    <li class="chip">Интеграции 1С / МойСклад / Битрикс 24</li>
+                                </ul>
+                            </div>
+
+                            <div class="engineering__group">
+                                <h3 class="engineering__group-title">
+                                    Ядро экспертизы №2 • Кастомные веб-сервисы и API
+                                </h3>
+                                <ul class="engineering__chips engineering__chips--accent">
+                                    <li class="chip">Node.js (NestJS / Express)</li>
+                                    <li class="chip">TypeScript</li>
+                                    <li class="chip">REST API / GraphQL / WebSockets</li>
+                                </ul>
+                            </div>
+
+                            <div class="engineering__group">
+                                <h3 class="engineering__group-title">
+                                    Вспомогательный стек (Frontend, БД и инфраструктура)
+                                </h3>
+                                <ul class="engineering__chips">
+                                    <li class="chip">React / Next.js</li>
+                                    <li class="chip">Vue.js</li>
+                                    <li class="chip">PostgreSQL / MySQL</li>
+                                    <li class="chip">Redis / ElasticSearch</li>
+                                    <li class="chip">Docker / Linux / CI/CD</li>
+                                </ul>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="team" aria-labelledby="team-title">
+            <div class="container">
+                <div class="team-header">
+                    <div>
+                        <h2 id="team-title">Наша команда</h2>
+                        <p>
+                            У нас работают специалисты узкого и широкого профиля, что позволяет обеспечить
+                            комплексный подход к решению ваших задач.
+                        </p>
+                    </div>
+                    <div class="team-navigation" role="group" aria-label="Навигация по команде">
+                        <button class="team-prev" type="button" aria-label="Предыдущий сотрудник">
+                            <img src="assets/icons/arrow_white.svg" alt="" />
+                        </button>
+                        <button class="team-count" type="button" aria-label="Следующий сотрудник">1/8</button>
+                        <button class="team-next" type="button" aria-label="Следующий сотрудник">
+                            <img src="assets/icons/arrow_white.svg" alt="" />
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper team-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide team-slide">
+                            <div class="team-slide__portrait">
+                                <img src="assets/images/team/employee-1.png" alt="Артемий Щепелев" />
+                            </div>
+                            <div class="team-slide__info">
+                                <p class="team-slide__name">Артемий Щепелев</p>
+                                <p class="team-slide__role">Frontend разработчик</p>
+                                <div class="team-slide__socials">
+                                    <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                        <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                                    </a>
+                                    <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                        <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide team-slide">
+                            <div class="team-slide__portrait">
+                                <img src="assets/images/team/employee-2.png" alt="Евгений Прудников" />
+                            </div>
+                            <div class="team-slide__info">
+                                <p class="team-slide__name">Евгений Прудников</p>
+                                <p class="team-slide__role">CEO, Директор</p>
+                                <div class="team-slide__socials">
+                                    <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                        <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                                    </a>
+                                    <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                        <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide team-slide">
+                            <div class="team-slide__portrait">
+                                <img src="assets/images/team/employee-3.png" alt="Елена Прудникова" />
+                            </div>
+                            <div class="team-slide__info">
+                                <p class="team-slide__name">Елена Прудникова</p>
+                                <p class="team-slide__role">Бухгалтер</p>
+                                <div class="team-slide__socials">
+                                    <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                        <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                                    </a>
+                                    <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                        <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide team-slide">
+                            <div class="team-slide__portrait">
+                                <img src="assets/images/team/employee-4.png" alt="Дмитрий Барзылович" />
+                            </div>
+                            <div class="team-slide__info">
+                                <p class="team-slide__name">Дмитрий Барзылович</p>
+                                <p class="team-slide__role">Системный администратор</p>
+                                <div class="team-slide__socials">
+                                    <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                        <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                                    </a>
+                                    <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                        <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide team-slide">
+                            <div class="team-slide__portrait">
+                                <img src="assets/images/team/employee-5.png" alt="Сотрудник 5" />
+                            </div>
+                            <div class="team-slide__info">
+                                <p class="team-slide__name">Владимир Косенков</p>
+                                <p class="team-slide__role">Back-end Разработчик</p>
+                                <div class="team-slide__socials">
+                                    <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                        <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                                    </a>
+                                    <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                        <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide team-slide">
+                            <div class="team-slide__portrait">
+                                <img src="assets/images/team/employee-6.png" alt="Сотрудник 6" />
+                            </div>
+                            <div class="team-slide__info">
+                                <p class="team-slide__name">Сотрудник 6</p>
+                                <p class="team-slide__role">Дизайнер</p>
+                                <div class="team-slide__socials">
+                                    <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                        <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                                    </a>
+                                    <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                        <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide team-slide">
+                            <div class="team-slide__portrait">
+                                <img src="assets/images/team/employee-7.png" alt="Сотрудник 7" />
+                            </div>
+                            <div class="team-slide__info">
+                                <p class="team-slide__name">Сотрудник 7</p>
+                                <p class="team-slide__role">Тестировщик</p>
+                                <div class="team-slide__socials">
+                                    <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                        <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                                    </a>
+                                    <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                        <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide team-slide">
+                            <div class="team-slide__portrait">
+                                <img src="assets/images/team/employee-8.png" alt="Сотрудник 8" />
+                            </div>
+                            <div class="team-slide__info">
+                                <p class="team-slide__name">Сотрудник 8</p>
+                                <p class="team-slide__role">Менеджер проектов</p>
+                                <div class="team-slide__socials">
+                                    <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                        <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                                    </a>
+                                    <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                        <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact_section" aria-labelledby="contact-title">
+            <div class="container">
+
+                <div class="contact__grid">
+
+                    <div class="contact__content">
+                        <h2 id="contact-title" class="contact__title">
+                            Обсудим ваш проект и<br />рассчитаем смету
+                        </h2>
+
+                        <p class="contact__intro">
+                            Оставьте заявку — с вами свяжется не менеджер холодных продаж,
+                            а технический руководитель проектов. Подпишем NDA до изучения
+                            ваших материалов.
+                        </p>
+
+                        <ul class="contact__benefits">
+                            <li class="contact__benefit">
+                                <span class="feature__mark" aria-hidden="true">
+                                    <img src="assets/icons/mark.svg" alt="">
+                                </span>
+                                Предварительная оценка сроков и бюджета за 24 часа
+                            </li>
+                            <li class="contact__benefit">
+                                <span class="feature__mark" aria-hidden="true">
+                                    <img src="assets/icons/mark.svg" alt="">
+                                </span>
+                                Подписание NDA до передачи вводных данных
+                            </li>
+                            <li class="contact__benefit">
+                                <span class="feature__mark" aria-hidden="true">
+                                    <img src="assets/icons/mark.svg" alt="">
+                                </span>
+                                Рекомендации по оптимизации стоимости разработки
+                            </li>
+                        </ul>
+
+                        <hr class="contact__divider" />
+
+                        <p class="contact__contacts-title">Прямые контакты для срочных вопросов:</p>
+
+                        <address class="contact__contacts">
+                            <a class="contact__contact" href="mailto:info@megaorion.ru">
+                                <span class="contact__contact-icon" aria-hidden="true"><img src="assets/icons/email.svg"
+                                        alt=""></span>
+                                info@megaorion.ru
+                            </a>
+                            <a class="contact__contact" href="tel:+74832329545">
+                                <span class="contact__contact-icon" aria-hidden="true">
+                                    <img src="assets/icons/phone.svg" alt="">
+                                </span>
+                                8 (4832) 32-95-45
+                            </a>
+                        </address>
+                    </div>
+
+                    <form class="contact__form" action="send.php" method="post" enctype="multipart/form-data"
+                        novalidate>
+                        <div class="contact__field">
+                            <label class="contact__label" for="contact-name">
+                                Ваше имя и должность <span class="contact__required" aria-hidden="true">*</span>
+                            </label>
+                            <input class="contact__input" id="contact-name" name="name" type="text"
+                                placeholder="Иван Петров, Директор" required autocomplete="name" />
+                        </div>
+
+                        <div class="contact__row">
+                            <div class="contact__field">
+                                <label class="contact__label" for="contact-phone">
+                                    Телефон <span class="contact__required" aria-hidden="true">*</span>
+                                </label>
+                                <input class="contact__input" id="contact-phone" name="phone" type="tel"
+                                    placeholder="+7 (999) 999-99-99" required autocomplete="tel" inputmode="tel" />
+                                <span class="contact__error" data-error-for="contact-phone" role="alert"></span>
+                            </div>
+
+                            <div class="contact__field">
+                                <label class="contact__label" for="contact-email">
+                                    Email <span class="contact__required" aria-hidden="true">*</span>
+                                </label>
+                                <input class="contact__input" id="contact-email" name="email" type="email"
+                                    placeholder="name@company.ru" required autocomplete="email" />
+                            </div>
+                        </div>
+
+                        <div class="contact__field">
+                            <label class="contact__label" for="contact-message">Коротко о задаче</label>
+                            <textarea class="contact__textarea" id="contact-message" name="message" rows="4"
+                                placeholder="Например: нужен B2B портал для дилеров с интеграцией 1С..."></textarea>
+                        </div>
+
+                        <div class="contact__actions">
+                            <div class="contact__field">
+                                <label class="contact__file">
+                                    <input class="contact__file-input" type="file" name="file"
+                                        accept=".pdf,.doc,.docx" />
+                                    <span class="contact__file-icon">+</span>
+                                    <span class="contact__file-text">Прикрепить ТЗ (PDF, DOCX)</span>
+                                </label>
+                                <span class="contact__file-name" role="status" aria-live="polite"></span>
+                            </div>
+
+                            <button class="btn btn--accent contact__submit" type="submit">
+                                Получить консультацию
+                            </button>
+                        </div>
+
+                        <p class="contact__status" role="status" aria-live="polite"></p>
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="interesting" aria-labelledby="interesting-title">
+            <div class="container">
+
+                <h2 id="interesting-title" class="interesting__title">Всё самое интересное</h2>
+
+                <div class="interesting__tabs" role="tablist" aria-label="Разделы">
+                    <button class="interesting__tab is-active" type="button" role="tab" aria-selected="true"
+                        data-tab="news">Новости</button>
+                    <button class="interesting__tab" type="button" role="tab" aria-selected="false"
+                        data-tab="events">События</button>
+                </div>
+
+                <div class="interesting__grid">
+
+                    <ul class="interesting__list" role="tabpanel" aria-label="Список материалов"></ul>
+
+                    <article class="interesting__feature">
+                        <div class="interesting__media">
+                            <img class="interesting__image" src="" alt="" />
+                        </div>
+                        <div class="interesting__content">
+                            <p class="interesting__date"></p>
+                            <h3 class="interesting__name"></h3>
+                            <a class="interesting__link" href="#" aria-label="Читать полностью">Смотреть все</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <a class="btn btn--accent interesting__all" href="#">Смотреть все</a>
+
+            </div>
+        </section>
+
+        <section class="faq" aria-labelledby="faq-title">
+            <div class="container">
+
+                <h2 id="faq-title" class="faq__title">Частые вопросы перед стартом</h2>
+
+                <ul class="faq__list">
+
+                    <li class="faq__item">
+                        <details class="faq__details" open>
+                            <summary class="faq__summary">
+                                <span class="faq__question">
+                                    Как вы оцениваете проект, если у вас еще нет готового ТЗ?
+                                </span>
+                                <span class="faq__arrow" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq__answer">
+                                <p>
+                                    Без готового ТЗ проект оценивают не точной цифрой, а ориентировочной вилкой
+                                    сроков и бюджета. Для этого сначала уточняют главную бизнес-задачу, ключевые
+                                    сценарии, ограничения по срокам и смотрят на похожие решения или референсы.
+                                </p>
+                            </div>
+                        </details>
+                    </li>
+
+                    <li class="faq__item">
+                        <details class="faq__details">
+                            <summary class="faq__summary">
+                                <span class="faq__question">
+                                    Кому принадлежат исключительные права на исходный код?
+                                </span>
+                                <span class="faq__arrow" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq__answer">
+                                <p>
+                                    Исключительные права на исходный код передаются заказчику после полной оплаты
+                                    работ. Это фиксируется в договоре и акте приёмки.
+                                </p>
+                            </div>
+                        </details>
+                    </li>
+
+                    <li class="faq__item">
+                        <details class="faq__details">
+                            <summary class="faq__summary">
+                                <span class="faq__question">
+                                    Как обеспечивается конфиденциальность и соответствие 152-ФЗ?
+                                </span>
+                                <span class="faq__arrow" aria-hidden="true"></span>
+                            </summary>
+                            <div class="faq__answer">
+                                <p>
+                                    Мы подписываем NDA, работаем с обезличенными данными на тестовых стендах
+                                    и соблюдаем требования 152-ФЗ при обработке и хранении персональных данных.
+                                </p>
+                            </div>
+                        </details>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+        <section class="clients">
+            <div class="container">
+                <div class="clients__head">
+                    <h2 class="clients__title">Наши партнеры</h2>
+
+                </div>
+
+                <div class="swiper clients__slider">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/hansa.png" alt="Логотип клиента 1" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/akarius.png" alt="Логотип клиента 2" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/angfa.png" alt="Логотип клиента 3" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/plitburg.png" alt="Логотип клиента 4" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/hansa.png" alt="Логотип клиента 5" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/akarius.png" alt="Логотип клиента 6" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/angfa.png" alt="Логотип клиента 7" />
+                        </div>
+                        <div class="swiper-slide clients__slide">
+                            <img class="clients__logo" src="assets/images/plitburg.png" alt="Логотип клиента 8" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer__top">
+                <p class="footer__subscribe-title">Подписывайтесь на новости и акции</p>
+                <form class="footer__subscribe" action="#" method="post">
+                    <label class="visually-hidden" for="footer-email">Email</label>
+                    <input class="footer__input" id="footer-email" name="email" type="email" placeholder="Email"
+                        required />
+                    <button class="footer__submit" type="submit" aria-label="Подписаться">
+                        <img src="assets/icons/arrow_form.svg" alt="" />
+                    </button>
+                </form>
+            </div>
+
+            <div class="footer__main">
+                <div class="footer__brand">
+                    <a class="footer__logo" href="/" aria-label="Megaorion">
+                        <img src="assets/images/logo_white.png" alt="" />
+                    </a>
+                    <p class="footer__tagline">Разработка и поддержка сайтов любой сложности</p>
+
+                    <ul class="footer__socials" aria-label="Социальные сети">
+                        <li>
+                            <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer__social" href="#" aria-label="ВКонтакте">
+                                <img class="social__mark" src="assets/icons/vk-mark.svg" alt="" />
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer__social" href="#" aria-label="Telegram">
+                                <img class="social__mark_tg" src="assets/icons/tg-mark.svg" alt="" />
+                            </a>
+                        </li>
+                        <li>
+                            <a class="footer__social" href="#" aria-label="Социальная сеть">
+                                <img class="social__mark_max" src="assets/icons/third-mark.svg" alt="" />
+                            </a>
+                        </li>
+                    </ul>
+
+                    <img class="footer__badge" src="assets/images/workspace.png" alt="workspace" />
+
+                    <p class="footer__copy">© 2026 Мегаорион Групп</p>
+                </div>
+
+                <div class="footer-menu">
+                    <div class="fmt">
+                        <nav class="footer__col" aria-label="Компания">
+                            <h2 class="footer__heading">Компания</h2>
+                            <ul class="footer__links">
+                                <li><a href="#">О компании</a></li>
+                                <li><a href="#">Сертификаты</a></li>
+                                <li><a href="#">Партнёры</a></li>
+                                <li><a href="#">Сотрудники</a></li>
+                                <li><a href="#">Отзывы</a></li>
+                                <li><a href="#">Реквизиты</a></li>
+                            </ul>
+                        </nav>
+
+                        <nav class="footer__col" aria-label="Услуги">
+                            <h2 class="footer__heading">Услуги</h2>
+                            <ul class="footer__links">
+                                <li><a href="#">Услуги 1C</a></li>
+                                <li><a href="#">Услуги 1С-Битрикс</a></li>
+                                <li><a href="#">Услуги B2B</a></li>
+                                <li><a href="#">Услуги OpenCart</a></li>
+                                <li><a href="#">Услуги продвижения</a></li>
+                            </ul>
+                        </nav>
+
+                        <nav class="footer__col footer__col--big" aria-label="Материалы">
+                            <ul class="footer__links footer__links--big">
+                                <li><a href="#">Новости</a></li>
+                                <li><a href="#">Статьи</a></li>
+                                <li><a href="#">Кейсы</a></li>
+                            </ul>
+                        </nav>
+
+                        <div class="footer__col footer__col--contacts">
+                            <h2 class="footer__heading">Контакты</h2>
+                            <address class="footer__contacts">
+                                <p class="footer__contact">
+                                    <span class="footer__contact-icon" aria-hidden="true">
+                                        <img src="assets/icons/place.svg" alt="" />
+                                    </span>
+                                    г. Брянск, пр-т Станке Димитрова, д 78 к1
+                                </p>
+                                <a class="footer__contact" href="tel:+74832329545">
+                                    <span class="footer__contact-icon" aria-hidden="true">
+                                        <img src="assets/icons/phone.svg" alt="" />
+                                    </span>
+                                    8 (4832) 32-95-45
+                                </a>
+                                <a class="footer__contact" href="mailto:info@megaorion.ru">
+                                    <span class="footer__contact-icon" aria-hidden="true">
+                                        <img src="assets/icons/email.svg" alt="" />
+                                    </span>
+                                    info@megaorion.ru
+                                </a>
+                            </address>
+                        </div>
+                    </div>
+
+                    <div class="fmb">
+                        <div class="footer__bottom">
+                            <a class="footer__legal" href="#">Раскрытие информации об ИТ-<br />деятельности
+                                организации</a>
+                            <a class="footer__legal" href="#">Политика конфиденциальности</a>
+                            <a class="footer__legal" href="#">Согласие на обработку персональных</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Ваш скрипт -->
+    <script src="script.js"></script>
 </body>
+
 </html>
